@@ -13,6 +13,11 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  runtimeConfig: {
+    // preenchido por modules/instalador.ts no build (null = sem instalador, mostra "em breve")
+    public: { instalador: null },
+  },
+
   // Sempre escuro: é a cara do app.
   colorMode: { preference: 'dark', fallback: 'dark' },
 

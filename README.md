@@ -7,7 +7,9 @@ Páginas:
 
 | Rota | Conteúdo |
 |---|---|
-| `/` | Início, Objetivo (problema → solução, animado pela rolagem), Recursos, O app (capturas numa moldura de tablet), Como funciona, Quem sou eu, Privacidade |
+| `/` | Início, Objetivo (problema → solução, animado pela rolagem), Recursos, O app (capturas numa moldura de tablet), Como funciona, Baixar, Quem sou eu, Privacidade |
+| `/download/Deslize-X.Y.Z.exe` | Instalador do Windows da última release do app (só quando o build tem o token, veja abaixo) |
+| `/windows` | Atalho fixo para o instalador mais novo |
 | `/privacidade` | Política de privacidade (link usado na Google Play) |
 | `/termos` | Termos de uso |
 
@@ -43,6 +45,7 @@ npm run preview    # serve .output/public para conferir
 | Problema → solução | `app/components/SecaoObjetivo.vue` (texto e animação) e `app/components/ilustracoes/CenaConexao.vue` (desenho) |
 | Recursos | `app/components/SecaoRecursos.vue` |
 | Capturas do app | `public/capturas/*.webp` (1600×1000, 16:10) e a lista em `app/components/SecaoApp.vue` |
+| Baixar (Windows e Android) | `app/components/SecaoBaixar.vue` |
 | Quem sou eu | `app/components/SecaoQuemSouEu.vue` (**texto provisório**) |
 | Cores | `app/assets/css/main.css` (`--color-deslize-*`; o roxo do app, `#5B3F9E`, é o 700) |
 
@@ -54,8 +57,35 @@ npm run preview    # serve .output/public para conferir
    - Framework preset: **Nuxt.js**
    - Build command: **`npx nuxt generate`**
    - Build output directory: **`.output/public`**
-4. Em **Environment variables**, adicione `NODE_VERSION` = `22`.
+4. Em **Settings → Variables and Secrets** (Production), adicione:
+   - `NODE_VERSION` = `22`
+   - `DESLIZE_GITHUB_TOKEN` (tipo **Secret**) = um token do GitHub para baixar o `.exe` da release (passo abaixo).
 5. **Save and Deploy**. A cada `git push` na `main` o site é publicado de novo.
+
+### Instalador do Windows na página
+
+O repositório do app é privado, então o link da release não abre para visitantes. Por isso o
+build do site baixa o `Deslize-X.Y.Z.exe` da **última release** (não pré-lançamento) de
+`cgsbarros/deslize` e o publica junto com o site (`modules/instalador.ts`). Sem o token, o site sai
+normalmente com "Em breve" no lugar do botão.
+
+1. Crie o token em GitHub → Settings → Developer settings → **Fine-grained tokens** → *Generate new token*:
+   *Repository access* → **Only select repositories** → `cgsbarros/deslize`;
+   *Permissions* → **Contents: Read-only** (só isso). Validade: até 1 ano (anote para renovar).
+2. Cole o token em `DESLIZE_GITHUB_TOKEN` na Cloudflare (passo 4 acima) e faça um novo deploy.
+
+Para o site se atualizar sozinho quando sair uma release nova:
+
+1. Cloudflare → projeto `deslize-app` → Settings → Builds → **Deploy hooks** → crie um (branch `main`) e copie a URL.
+2. No repositório do app: Settings → Secrets and variables → Actions → **New repository secret**
+   `CLOUDFLARE_DEPLOY_HOOK_SITE` com essa URL. O `release.yml` chama o gancho no fim de cada release.
+
+Para testar localmente: `DESLIZE_GITHUB_TOKEN=... npm run generate`.
+
+### QR code da Google Play
+
+Gerado no build a partir de `loja.playUrl` em `app/app.config.ts`. Enquanto `loja.publicado` for
+`false`, aparece apagado com "Em breve na Google Play". Quando o app sair na loja, troque para `true`.
 
 Link da política para a Play Console: `https://deslize-app.pages.dev/privacidade`
 

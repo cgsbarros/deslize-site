@@ -2,6 +2,7 @@
 const links = [
   { label: 'Objetivo', to: '/#objetivo' },
   { label: 'O app', to: '/#app' },
+  { label: 'Baixar', to: '/#baixar' },
   { label: 'Quem sou eu', to: '/#quem-sou-eu' },
   { label: 'Privacidade', to: '/privacidade' },
 ]
@@ -11,7 +12,7 @@ watch(() => route.fullPath, () => (aberto.value = false))
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 border-b border-white/5 bg-tinta/70 backdrop-blur-xl">
+  <header class="sticky top-0 z-50 border-b border-white/5 bg-tinta/85 backdrop-blur-md">
     <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
       <NuxtLink to="/" class="group flex items-center gap-2.5" aria-label="Deslize, página inicial">
         <MarcaDeslize :tamanho="30" class="transition-transform duration-300 group-hover:-rotate-6" />

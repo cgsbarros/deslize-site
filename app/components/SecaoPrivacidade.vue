@@ -1,7 +1,6 @@
 <template>
   <section aria-labelledby="priv-titulo" class="mx-auto max-w-6xl px-5 pb-28 sm:px-8">
     <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-deslize-800/50 via-tinta-2 to-tinta p-8 sm:p-14">
-      <InspiraBorderBeam :size="200" :duration="16" color-from="#d4c8ef" color-to="#5b3f9e" />
       <div class="grid gap-10 md:grid-cols-[1.3fr_1fr] md:items-end">
         <div>
           <UIcon name="i-ph-shield-check" class="h-9 w-9 text-deslize-300" />

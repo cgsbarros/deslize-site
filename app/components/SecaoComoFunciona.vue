@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const etapas = [
-  { titulo: 'Instale o programa no PC', texto: 'O Deslize para Windows roda perto do relógio e manda o mouse, o teclado e a área de transferência para o tablet. Durante o beta ele é enviado pelo próprio desenvolvedor.' },
+  { titulo: 'Instale o programa no PC', texto: 'Baixe o Deslize para Windows aqui no site. Ele roda perto do relógio e manda o mouse, o teclado e a área de transferência para o tablet.' },
   { titulo: 'Pareie pelo QR code', texto: 'Com os dois na mesma rede (Wi-Fi de casa ou Tailscale), leia o QR code da janela do PC com o app. É uma vez só.' },
   { titulo: 'Leve o mouse até a borda', texto: 'Escolha de que lado do monitor o tablet fica. Passou da borda, o cursor está no tablet.' },
 ]

@@ -52,11 +52,11 @@ useCena(raiz, (gsap) => {
         </p>
 
         <div class="entra mt-9 flex flex-wrap items-center gap-3">
-          <UButton to="#objetivo" size="xl" trailing-icon="i-lucide-arrow-down" class="rounded-full px-6">
-            Entender a ideia
+          <UButton to="#baixar" size="xl" icon="i-lucide-download" class="rounded-full px-6">
+            Baixar
           </UButton>
-          <UButton to="/privacidade" size="xl" color="neutral" variant="ghost" icon="i-ph-shield-check" class="rounded-full px-5">
-            Política de privacidade
+          <UButton to="#objetivo" size="xl" color="neutral" variant="ghost" trailing-icon="i-lucide-arrow-down" class="rounded-full px-5">
+            Entender a ideia
           </UButton>
         </div>
 
