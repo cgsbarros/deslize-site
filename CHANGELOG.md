@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 (2026-12-14)
+
+- O link **Objetivo** (menu, rodapé e botão do topo) agora para no fim da cena, com o desenho
+  completo (um só mouse e o cursor no tablet), inclusive vindo de outra página. Seções com
+  `data-rolar-ate="fim"` fazem isso.
+
 ## 0.2.1 (2026-12-14)
 
 - Corrige a rolagem dos links para as seções (menu, rodapé e botões do topo): clicar várias vezes
