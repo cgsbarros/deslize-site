@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 (2026-12-14)
+
+- Corrige a rolagem dos links para as seções (menu, rodapé e botões do topo): clicar várias vezes
+  fazia o roteador e o Lenis rolarem ao mesmo tempo e a página parava no lugar errado; com a
+  seção já na URL, o clique não rolava. Agora um só responsável rola até a seção
+  (`app/utils/rolarPara.ts` e `app/router.options.ts`).
+
 ## 0.2.0 (2026-12-14)
 
 - Seção **Baixar**: instalador do Windows da última release do app, baixado no build
