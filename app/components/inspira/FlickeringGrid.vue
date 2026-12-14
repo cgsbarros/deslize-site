@@ -52,7 +52,7 @@ function setupCanvas(
   squares: Float32Array;
   dpr: number;
 } {
-  const dpr = window.devicePixelRatio || 1;
+  const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
   canvas.width = width * dpr;
   canvas.height = height * dpr;
   canvas.style.width = `${width}px`;
@@ -117,9 +117,16 @@ let resizeObserver: ResizeObserver | undefined;
 let intersectionObserver: IntersectionObserver | undefined;
 let lastTime = 0;
 
+// Deslize: ~12 quadros por segundo bastam para o piscar e poupam a CPU na rolagem.
+const INTERVALO_MS = 1000 / 12;
+
 function animate(time: number) {
   if (!isInView.value) return;
 
+  if (time - lastTime < INTERVALO_MS) {
+    animationFrameId = requestAnimationFrame(animate);
+    return;
+  }
   const deltaTime = (time - lastTime) / 1000;
   lastTime = time;
 

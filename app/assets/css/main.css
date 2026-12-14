@@ -72,17 +72,6 @@ html.lenis, html.lenis body { height: auto; }
 .traco-forte { stroke: white; }
 .traco-tracejado { stroke-dasharray: 4 6; }
 
-/* Grão leve por cima de tudo, para o fundo não parecer chapado */
-.grao::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 60;
-  opacity: 0.035;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
 /* Texto legal (política e termos) */
 .legal h2 { @apply mt-12 mb-4 text-2xl font-semibold text-white; }
 .legal h3 { @apply mt-8 mb-3 text-lg font-semibold text-white; }

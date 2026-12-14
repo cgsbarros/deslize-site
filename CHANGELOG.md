@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0 (2026-12-14)
+
+- Seção **Baixar**: instalador do Windows da última release do app, baixado no build
+  (`DESLIZE_GITHUB_TOKEN`), com versão, tamanho, data, SHA-256 e o aviso do SmartScreen.
+  Atalho fixo `/windows`. Sem o token, mostra "Em breve".
+- QR code da Google Play (apagado com "Em breve" até `loja.publicado` virar `true`).
+- "Baixar" no menu, no rodapé e como botão principal do topo.
+- Rolagem mais leve: sem a camada de grão em tela cheia, sem o blur gigante atrás do tablet,
+  cabeçalho com menos desfoque, grade do topo a 12 quadros por segundo e laço do topo parado
+  fora da tela.
+
 ## 0.1.0 (2026-12-14)
 
 Primeira versão do site.

@@ -21,6 +21,7 @@ const ano = 2026
         <ul class="mt-4 space-y-2.5 text-sm">
           <li><NuxtLink to="/#objetivo" class="text-zinc-400 hover:text-white">Objetivo</NuxtLink></li>
           <li><NuxtLink to="/#app" class="text-zinc-400 hover:text-white">O app</NuxtLink></li>
+          <li><NuxtLink to="/#baixar" class="text-zinc-400 hover:text-white">Baixar</NuxtLink></li>
           <li><NuxtLink to="/#quem-sou-eu" class="text-zinc-400 hover:text-white">Quem sou eu</NuxtLink></li>
         </ul>
       </div>

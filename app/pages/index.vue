@@ -15,6 +15,7 @@ useSeoMeta({
     <SecaoRecursos />
     <SecaoApp />
     <SecaoComoFunciona />
+    <SecaoBaixar />
     <SecaoQuemSouEu />
     <SecaoPrivacidade />
   </div>

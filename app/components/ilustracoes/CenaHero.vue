@@ -35,6 +35,15 @@ useCena(raiz, (gsap) => {
     .to({}, { duration: 1.2 })
     .to([q('.cursor'), q('.colado')], { opacity: 0, duration: 0.4 })
     .to(q('.mouse'), { x: 0, duration: 0.6 }, '<')
+
+  // fora da tela, o laço para (nada de animar o que ninguém vê)
+  const { $ScrollTrigger } = useNuxtApp()
+  ;($ScrollTrigger as typeof import('gsap/ScrollTrigger').ScrollTrigger).create({
+    trigger: raiz.value,
+    start: 'top bottom',
+    end: 'bottom top',
+    onToggle: (st) => (st.isActive ? laco.resume() : laco.pause()),
+  })
 })
 </script>
 

@@ -76,7 +76,7 @@ useCena(raiz, (gsap) => {
   <section id="app" ref="raiz" aria-labelledby="app-titulo" class="relative">
     <div ref="palco" class="relative flex min-h-dvh items-center overflow-hidden py-20">
       <!-- brilho roxo atrás do tablet -->
-      <div class="pointer-events-none absolute left-1/2 top-1/2 -z-0 h-[70vh] w-[80vw] -translate-x-1/2 -translate-y-1/2 rounded-full bg-deslize-700/25 blur-[120px]" />
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_55%_45%_at_50%_50%,rgb(91_63_158/0.22),transparent_70%)]" />
 
       <div class="relative mx-auto grid w-full max-w-6xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[1.45fr_0.8fr] lg:gap-14">
         <div class="[perspective:1400px]">
