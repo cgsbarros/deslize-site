@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@source "../../../content/**/*";
+
+@theme static {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Roxo do app: #5B3F9E é o 700 (cor de destaque das capturas da loja). */
+  --color-deslize-50: #f4f1fb;
+  --color-deslize-100: #e9e3f7;
+  --color-deslize-200: #d4c8ef;
+  --color-deslize-300: #b6a2e2;
+  --color-deslize-400: #9677d0;
+  --color-deslize-500: #7a58bd;
+  --color-deslize-600: #6847ad;
+  --color-deslize-700: #5b3f9e;
+  --color-deslize-800: #4b3482;
+  --color-deslize-900: #3e2d69;
+  --color-deslize-950: #271b45;
+
+  /* Fundo: o mesmo quase-preto arroxeado da interface do app. */
+  --color-tinta: #0f0d15;
+  --color-tinta-2: #16131e;
+  --color-linha: #c9b8f2;
+}
+
+:root {
+  --ui-bg: var(--color-tinta);
+  --ui-bg-muted: var(--color-tinta-2);
+  --ui-bg-elevated: #1c1826;
+  --ui-border: rgb(255 255 255 / 0.08);
+}
+
+html {
+  background: var(--color-tinta);
+  color-scheme: dark;
+}
+
+body {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  @apply text-zinc-300 antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: var(--color-deslize-700);
+  color: white;
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* Desenhos em linha fina */
+.traco {
+  fill: none;
+  stroke: var(--color-linha);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+.traco-fraco { stroke-opacity: 0.35; }
+.traco-forte { stroke: white; }
+.traco-tracejado { stroke-dasharray: 4 6; }
+
+/* Grão leve por cima de tudo, para o fundo não parecer chapado */
+.grao::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Texto legal (política e termos) */
+.legal h2 { @apply mt-12 mb-4 text-2xl font-semibold text-white; }
+.legal h3 { @apply mt-8 mb-3 text-lg font-semibold text-white; }
+.legal p, .legal li { @apply leading-relaxed text-zinc-300; }
+.legal p { @apply my-4; }
+.legal ul { @apply my-4 list-disc space-y-2 pl-6 marker:text-deslize-400; }
+.legal strong { @apply font-semibold text-white; }
+.legal a { @apply text-deslize-300 underline underline-offset-4 hover:text-white; }
+.legal table { @apply my-6 w-full border-collapse text-sm; }
+.legal th { @apply border-b border-white/15 py-3 pr-4 text-left font-semibold text-white; }
+.legal td { @apply border-b border-white/5 py-3 pr-4 align-top text-zinc-300; }
+.legal .tabela { @apply -mx-4 overflow-x-auto px-4; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* títulos do Markdown vêm com âncora: sem cara de link */
+.legal h2 a, .legal h3 a { @apply text-inherit no-underline hover:text-white; }

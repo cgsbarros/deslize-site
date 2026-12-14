@@ -1,0 +1,14 @@
+# Changelog
+
+## 0.1.0 (2026-12-14)
+
+Primeira versão do site.
+
+- Página inicial com Início, Objetivo, Recursos, O app, Como funciona, Quem sou eu e Privacidade.
+- Desenhos em linha fina (SVG) animados com GSAP: o cursor atravessando do monitor para o tablet
+  no topo, e a história "dois teclados e dois mouses → um mouse só" presa à rolagem no Objetivo.
+- Moldura de tablet com as capturas reais do app trocando conforme a rolagem.
+- `/privacidade` e `/termos` em Markdown (`@nuxt/content`), com o texto do app.
+- Respeita "reduzir movimento": sem rolagem suave e com as cenas paradas.
+- Site estático (`nuxt generate`) pronto para a Cloudflare Pages em `deslize-app.pages.dev`.
+- "Quem sou eu" com texto provisório.
