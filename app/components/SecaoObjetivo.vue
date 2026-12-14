@@ -92,7 +92,7 @@ useCena(raiz, (gsap) => {
 </script>
 
 <template>
-  <section id="objetivo" ref="raiz" aria-labelledby="objetivo-titulo" class="relative">
+  <section id="objetivo" ref="raiz" data-rolar-ate="fim" aria-labelledby="objetivo-titulo" class="relative">
     <h2 id="objetivo-titulo" class="sr-only">Objetivo</h2>
 
     <!-- Com animação: palco preso na tela -->
