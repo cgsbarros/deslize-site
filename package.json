@@ -2,7 +2,7 @@
   "name": "deslize-site",
   "private": true,
   "type": "module",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "Site do Deslize: o mouse e o teclado do PC no seu tablet Android",
   "scripts": {
     "dev": "nuxt dev",

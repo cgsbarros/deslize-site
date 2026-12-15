@@ -1,7 +1,7 @@
 ---
 title: Termos de uso
 description: As regras de uso do app Deslize.
-atualizado: 11/12/2026
+atualizado: 15/12/2026
 ---
 
 
@@ -47,4 +47,4 @@ Deskflow, Barrier, Android e Windows são marcas de seus respectivos donos. O De
 
 ## 11. Lei aplicável e contato
 
-Estes termos seguem as leis do Brasil. Dúvidas: escreva para o e-mail de contato da página do app na Google Play.
+Estes termos seguem as leis do Brasil. Dúvidas: escreva para [barroscgs@gmail.com](mailto:barroscgs@gmail.com), o mesmo e-mail de contato da página do app na Google Play.

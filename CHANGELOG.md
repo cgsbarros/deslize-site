@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 (2026-12-15)
+
+- **Quem sou eu** com o texto e a foto do autor (Cauã Barros), LinkedIn e e-mail de contato.
+- Política e termos: o contato agora é o e-mail `barroscgs@gmail.com`.
+
 ## 0.2.2 (2026-12-14)
 
 - O link **Objetivo** (menu, rodapé e botão do topo) agora para no fim da cena, com o desenho

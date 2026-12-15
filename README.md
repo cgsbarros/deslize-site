@@ -46,7 +46,7 @@ npm run preview    # serve .output/public para conferir
 | Recursos | `app/components/SecaoRecursos.vue` |
 | Capturas do app | `public/capturas/*.webp` (1600×1000, 16:10) e a lista em `app/components/SecaoApp.vue` |
 | Baixar (Windows e Android) | `app/components/SecaoBaixar.vue` |
-| Quem sou eu | `app/components/SecaoQuemSouEu.vue` (**texto provisório**) |
+| Quem sou eu | `app/components/SecaoQuemSouEu.vue` (foto em `public/img/caua-barros.webp`) |
 | Cores | `app/assets/css/main.css` (`--color-deslize-*`; o roxo do app, `#5B3F9E`, é o 700) |
 
 ## Publicar na Cloudflare Pages
