@@ -23,20 +23,17 @@ useCena(raiz, (gsap) => {
 <template>
   <section id="quem-sou-eu" ref="raiz" aria-labelledby="quem-titulo" class="mx-auto max-w-6xl px-5 py-28 sm:px-8">
     <div class="grid gap-12 md:grid-cols-[0.85fr_1.15fr] md:items-center md:gap-16">
-      <figure class="entra relative mx-auto w-full max-w-[17rem] sm:max-w-sm">
-        <!-- moldura em linha fina, deslocada, no estilo dos desenhos do site -->
-        <div class="absolute -inset-2 translate-x-2 translate-y-2 rounded-[2rem] sm:-inset-3 sm:translate-x-3 sm:translate-y-3 border border-deslize-300/30" aria-hidden="true" />
-        <div class="relative overflow-hidden rounded-[2rem] border border-white/10 bg-tinta-2">
-          <NuxtImg
-            src="/img/caua-barros.webp"
-            :alt="`Foto de ${autor.nome}`"
-            width="800"
-            height="1000"
-            loading="lazy"
-            class="aspect-[4/5] h-auto w-full object-cover"
-          />
-          <div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-tinta/80 to-transparent" />
-        </div>
+      <figure class="entra relative mx-auto w-full max-w-[16rem] sm:max-w-[20rem]">
+        <!-- anel em linha fina, no estilo dos desenhos do site -->
+        <div class="absolute -inset-3 rounded-full border border-deslize-300/40 sm:-inset-4" aria-hidden="true" />
+        <NuxtImg
+          src="/img/caua-barros.webp"
+          :alt="`Foto de ${autor.nome}`"
+          width="800"
+          height="800"
+          loading="lazy"
+          class="relative aspect-square h-auto w-full rounded-full border border-white/10 object-cover"
+        />
       </figure>
 
       <div>
