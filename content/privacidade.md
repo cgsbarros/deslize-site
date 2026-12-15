@@ -1,7 +1,7 @@
 ---
 title: Política de privacidade
 description: "Que dados o Deslize usa, para quê e para onde vão. Resumo: nada é coletado."
-atualizado: 10/12/2026
+atualizado: 15/12/2026
 ---
 
 
@@ -75,4 +75,4 @@ O app não é direcionado a crianças e não coleta dados de ninguém.
 
 ## Contato
 
-Dúvidas sobre esta política: escreva para o e-mail de contato da ficha do app na Google Play.
+Dúvidas sobre esta política: escreva para [barroscgs@gmail.com](mailto:barroscgs@gmail.com), o mesmo e-mail de contato da ficha do app na Google Play.
