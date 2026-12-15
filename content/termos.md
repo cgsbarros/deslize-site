@@ -39,7 +39,7 @@ Na máxima extensão permitida pela lei, o desenvolvedor não se responsabiliza 
 
 ## 9. Privacidade
 
-O Deslize não coleta dados para o desenvolvedor nem para terceiros. O que o app troca vai só entre este aparelho e o computador que você conectou. Os detalhes estão na política de privacidade, no link da página do app na Google Play.
+O Deslize não coleta dados para o desenvolvedor nem para terceiros. O que o app troca vai só entre este aparelho e o computador que você conectou. Os detalhes estão na [política de privacidade](/privacidade).
 
 ## 10. Marcas de terceiros
 
