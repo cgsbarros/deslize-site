@@ -11,7 +11,7 @@ const ano = 2026
           <span class="font-display text-lg font-semibold text-white">Deslize</span>
         </NuxtLink>
         <p class="mt-4 max-w-sm text-sm leading-relaxed text-zinc-500">
-          O mouse e o teclado do PC direto no seu tablet Android.
+          O mouse e o teclado do PC direto no seu tablet ou celular Android.
           Um projeto independente, feito no Brasil.
         </p>
       </div>
