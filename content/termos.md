@@ -35,7 +35,7 @@ Na máxima extensão permitida pela lei, o desenvolvedor não se responsabiliza 
 
 ## 8. Privacidade
 
-O Deslize não coleta dados para o desenvolvedor nem para terceiros. O que o app troca vai só entre este aparelho e o computador que você conectou. Os detalhes estão na [política de privacidade](/privacidade).
+O Deslize não coleta dados por conta própria. O que o app troca vai só entre este aparelho e o computador que você conectou. A única exceção é o relato de bug: quando você toca em Relatar um bug e depois em Enviar, o texto que escreveu, o print que escolheu, os dados do aparelho e o registro do app que aparecem na tela vão para o desenvolvedor. Os detalhes estão na [política de privacidade](/privacidade).
 
 ## 9. Marcas de terceiros
 

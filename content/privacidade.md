@@ -11,9 +11,11 @@ app usa e para quê.
 
 ## Resumo
 
-- O Deslize **não coleta, não vende e não envia** dados para o desenvolvedor nem para terceiros.
-- Não há conta, anúncios, análise de uso (analytics) nem relatório de falhas enviado pela rede.
+- O Deslize **não coleta nem vende** dados por conta própria.
+- Não há conta, anúncios, análise de uso (analytics) nem relatório de falhas automático.
 - Tudo o que o app troca vai só para o computador que **você** configurou (o servidor Deskflow).
+- A única coisa que vai para o desenvolvedor é um **relato de bug que você mesmo envia**, pelo botão
+  Relatar um bug, depois de ver o que vai junto (veja abaixo).
 
 ## Dados que o app usa
 
@@ -54,6 +56,25 @@ de ler o aviso dentro do app e tocar em "Concordo".
 - Nada é enviado ao desenvolvedor nem a terceiros, e nada é gravado.
 - Você pode desligar o serviço a qualquer momento em Configurações › Acessibilidade.
 
+## Relato de bug
+
+O botão Relatar um bug (o inseto no canto da tela) abre um formulário. Nada é enviado até você
+tocar em **Enviar**, e o formulário mostra antes tudo o que vai junto:
+
+| Dado | Obrigatório? |
+|---|---|
+| O texto que você escreveu em "O que aconteceu?" | Sim |
+| Modelo do aparelho, versão da ROM e do Android, versão do app e modo de controle | Sim |
+| As últimas linhas do registro do app (conexão, erros; não têm o que você digita nem o que copia) | Não: dá para desmarcar |
+| Um print que você escolher da galeria | Não |
+
+O relato vai por conexão criptografada (HTTPS) para um serviço do desenvolvedor na Cloudflare, que o
+grava num banco de dados do desenvolvedor no Notion. Ele é usado só para encontrar e corrigir o
+problema. Não pedimos nome nem e-mail; se você escrever algum dado pessoal no texto ou no print, ele
+vai junto. O endereço IP é usado pela Cloudflare só para limitar envios seguidos e não é gravado no
+relato. Para pedir que um relato seja apagado, escreva para o contato abaixo dizendo a data e o que
+você escreveu. Os relatos são apagados quando o problema é resolvido ou, no máximo, em 1 ano.
+
 ## Retenção e exclusão
 
 Os dados ficam no armazenamento privado do app. Desinstalar o app ou limpar os dados dele nas
@@ -62,7 +83,7 @@ podem ser apagadas a qualquer momento pelo sistema.
 
 ## Crianças
 
-O app não é direcionado a crianças e não coleta dados de ninguém.
+O app não é direcionado a crianças e só recebe os relatos de bug que a própria pessoa decide enviar.
 
 ## Contato
 
