@@ -1,9 +1,9 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Deslize: o mouse e o teclado do PC no seu tablet',
-  ogTitle: 'Deslize: o mouse e o teclado do PC no seu tablet',
-  description: 'Leve o cursor do computador para o tablet Android: um mouse, um teclado e a área de transferência compartilhada. Gratuito e sem coleta de dados.',
-  ogDescription: 'Leve o cursor do computador para o tablet Android: um mouse, um teclado e a área de transferência compartilhada.',
+  title: 'Deslize: o mouse e o teclado do PC no seu tablet ou celular',
+  ogTitle: 'Deslize: o mouse e o teclado do PC no seu tablet ou celular',
+  description: 'Leve o cursor do computador para o tablet ou celular Android: um mouse, um teclado e a área de transferência compartilhada. Gratuito e sem coleta de dados.',
+  ogDescription: 'Leve o cursor do computador para o tablet ou celular Android: um mouse, um teclado e a área de transferência compartilhada.',
   ogUrl: 'https://deslize-app.pages.dev/',
 })
 </script>

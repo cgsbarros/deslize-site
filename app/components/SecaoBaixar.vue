@@ -19,7 +19,7 @@ const qr = renderSVG(loja.playUrl, { ecc: 'M', border: 2, pixelSize: 1, whiteCol
   <section id="baixar" aria-labelledby="baixar-titulo" class="mx-auto max-w-6xl px-5 py-28 sm:px-8">
     <p class="font-display text-xs font-semibold uppercase tracking-[0.2em] text-deslize-300">Baixar</p>
     <h2 id="baixar-titulo" class="mt-4 max-w-2xl text-3xl font-semibold leading-tight text-white sm:text-4xl">
-      Um programa no PC, um app no tablet.
+      Um programa no PC, um app no tablet ou no celular.
     </h2>
 
     <div class="mt-14 grid gap-4 lg:grid-cols-[1.15fr_1fr]">
@@ -36,7 +36,7 @@ const qr = renderSVG(loja.playUrl, { ecc: 'M', border: 2, pixelSize: 1, whiteCol
         </div>
 
         <p class="mt-6 max-w-md leading-relaxed text-zinc-400">
-          O programa do computador manda o mouse, o teclado e a área de transferência para o tablet.
+          O programa do computador manda o mouse, o teclado e a área de transferência para o tablet ou o celular.
           Fica perto do relógio do Windows e mostra o QR code para parear.
         </p>
 

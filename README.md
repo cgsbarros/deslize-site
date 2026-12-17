@@ -49,6 +49,23 @@ npm run preview    # serve .output/public para conferir
 | Quem sou eu | `app/components/SecaoQuemSouEu.vue` (foto em `public/img/caua-barros.webp`) |
 | Cores | `app/assets/css/main.css` (`--color-deslize-*`; o roxo do app, `#5B3F9E`, é o 700) |
 
+## Branches
+
+| Branch | Para quê |
+|---|---|
+| `main` | **Produção**: cada push publica `deslize-app.pages.dev` |
+| `dev` | Desenvolvimento: toda correção de bug ou ajuste entra aqui primeiro |
+
+Fluxo:
+
+1. Crie a branch da mudança a partir da `dev` (`git switch dev && git pull && git switch -c fix/descricao`).
+2. Abra o PR **para a `dev`**. A Cloudflare publica a `dev` como prévia em
+   **https://dev.deslize-app.pages.dev** para conferir antes.
+3. Conferido, abra um PR **da `dev` para a `main`**. O merge publica em produção.
+
+Para a prévia da `dev` ter o instalador do Windows, o `DESLIZE_GITHUB_TOKEN` também precisa estar
+nas variáveis de **Preview** da Cloudflare (não só em Production).
+
 ## Publicar na Cloudflare Pages
 
 1. Cloudflare → **Workers & Pages** → **Create** → **Pages** → **Connect to Git** e escolha este repositório.
