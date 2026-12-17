@@ -46,7 +46,7 @@ useCena(raiz, (gsap) => {
         </h1>
 
         <p class="entra mt-7 max-w-xl text-lg leading-relaxed text-zinc-400">
-          O Deslize transforma o seu tablet Android em mais uma tela do computador.
+          O Deslize transforma o seu tablet ou celular Android em mais uma tela do computador.
           O cursor atravessa a borda do monitor, o teclado vai junto e a área de transferência
           passa a ser uma só.
         </p>

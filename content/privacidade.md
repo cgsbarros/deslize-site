@@ -1,19 +1,21 @@
 ---
 title: Política de privacidade
 description: "Que dados o Deslize usa, para quê e para onde vão. Resumo: nada é coletado."
-atualizado: 15/12/2026
+atualizado: 17/12/2026
 ---
 
 
 O Deslize é um cliente do Deskflow/Barrier para Android: ele recebe o mouse, o teclado e o
-clipboard de um computador da sua rede e os aplica no aparelho. Esta política explica que dados o
+clipboard de um computador da sua rede e os aplica no aparelho, seja um tablet ou um celular. Esta política explica que dados o
 app usa e para quê.
 
 ## Resumo
 
-- O Deslize **não coleta, não vende e não envia** dados para o desenvolvedor nem para terceiros.
-- Não há conta, anúncios, análise de uso (analytics) nem relatório de falhas enviado pela rede.
+- O Deslize **não coleta nem vende** dados por conta própria.
+- Não há conta, anúncios, análise de uso (analytics) nem relatório de falhas automático.
 - Tudo o que o app troca vai só para o computador que **você** configurou (o servidor Deskflow).
+- A única coisa que vai para o desenvolvedor é um **relato de bug que você mesmo envia**, pelo botão
+  Relatar um bug, depois de ver o que vai junto (veja abaixo).
 
 ## Dados que o app usa
 
@@ -25,8 +27,7 @@ app usa e para quê.
 | Texto selecionado num campo, só quando você aperta Ctrl+C ou Ctrl+X no computador | Copiar do aparelho para o computador | Só para o seu computador |
 | Recorte de uma captura de tela, só quando você aperta Print Screen no computador e escolhe a área | Copiar um print do aparelho | Área de transferência do aparelho e do seu computador |
 | Clipboard (texto, HTML e imagens) | Copiar e colar entre o computador e o aparelho | Só entre o aparelho e o seu computador, enquanto conectado |
-| Chave de pareamento da depuração sem fio | Iniciar o servidor de input no próprio aparelho | Fica só no aparelho |
-| Preferências (roda do mouse, tipo de cursor) | Lembrar as suas escolhas | Fica só no aparelho |
+| Preferências (roda do mouse, teclado da tela) | Lembrar as suas escolhas | Fica só no aparelho |
 
 O app não pede localização, contatos, câmera, microfone nem arquivos.
 
@@ -38,7 +39,6 @@ O app não pede localização, contatos, câmera, microfone nem arquivos.
   o app em segundo plano e mostrar que ela está ativa.
 - **Sobrepor a outros apps**: desenhar a seta do mouse por cima dos outros apps.
 - **Acender a tela**: acender o aparelho quando chega input do computador.
-- **Multicast de Wi-Fi**: encontrar a depuração sem fio do próprio aparelho na rede local.
 
 ## Serviço de acessibilidade
 
@@ -56,12 +56,24 @@ de ler o aviso dentro do app e tocar em "Concordo".
 - Nada é enviado ao desenvolvedor nem a terceiros, e nada é gravado.
 - Você pode desligar o serviço a qualquer momento em Configurações › Acessibilidade.
 
-## Depuração sem fio (Modo avançado, opcional)
+## Relato de bug
 
-Para recursos extras (a seta do mouse do próprio Android e o teclado físico), o Android exige
-permissões que só a depuração (ADB) tem. Se você ligar o Modo avançado, o Deslize
-pareia com a depuração sem fio **do próprio aparelho** e inicia um pequeno servidor local que só
-aceita conexões do app (127.0.0.1, com segredo). Nada disso fica acessível a outros aparelhos.
+O botão Relatar um bug (o inseto no canto da tela) abre um formulário. Nada é enviado até você
+tocar em **Enviar**, e o formulário mostra antes tudo o que vai junto:
+
+| Dado | Obrigatório? |
+|---|---|
+| O texto que você escreveu em "O que aconteceu?" | Sim |
+| Modelo do aparelho, versão da ROM e do Android, versão do app e modo de controle | Sim |
+| As últimas linhas do registro do app (conexão, erros; não têm o que você digita nem o que copia) | Não: dá para desmarcar |
+| Um print que você escolher da galeria | Não |
+
+O relato vai por conexão criptografada (HTTPS) para um serviço do desenvolvedor na Cloudflare, que o
+grava num banco de dados do desenvolvedor no Notion. Ele é usado só para encontrar e corrigir o
+problema. Não pedimos nome nem e-mail; se você escrever algum dado pessoal no texto ou no print, ele
+vai junto. O endereço IP é usado pela Cloudflare só para limitar envios seguidos e não é gravado no
+relato. Para pedir que um relato seja apagado, escreva para o contato abaixo dizendo a data e o que
+você escreveu. Os relatos são apagados quando o problema é resolvido ou, no máximo, em 1 ano.
 
 ## Retenção e exclusão
 
@@ -71,7 +83,7 @@ podem ser apagadas a qualquer momento pelo sistema.
 
 ## Crianças
 
-O app não é direcionado a crianças e não coleta dados de ninguém.
+O app não é direcionado a crianças e só recebe os relatos de bug que a própria pessoa decide enviar.
 
 ## Contato
 
